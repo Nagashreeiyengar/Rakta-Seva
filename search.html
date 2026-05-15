@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Donor</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="navbar">
+
+        <div class="logo">
+            🩸 Rakta Seva
+        </div>
+
+        <div class="nav-links">
+
+            <a href="index.html">Home</a>
+
+            <a href="register.html">Register</a>
+
+            <button onclick="logoutUser()">
+            Logout
+        </button>
+
+        </div>
+
+    </div>
+
+    <div class="container">
+
+        <h1 class="page-title">Search Donor</h1>
+<input type="text"
+       id="searchBlood"
+       placeholder="Enter Blood Group">
+
+<br><br>
+
+<input type="text"
+       id="searchLocation"
+       placeholder="Enter Location">
+
+<br><br>
+
+        <button onclick="searchDonor()">
+            Search
+        </button>
+
+        <div id="result"></div>
+
+    </div>
+
+</body>
+<script src="script.js"></script>
+</html>
